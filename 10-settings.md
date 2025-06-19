@@ -1,4 +1,4 @@
-## SETTING UP AUTOMATIC SWITCHING:
+## AUTOMATIC SWITCHING:
 The sonoff can switch automatically based on the time (timers) or based on sensor readings (e.g. thermostate)
 via the webinterface we can do all the configuration. For instance we can configure a thermostate, when we connected a temperature sensor<br>
 ## setup a thermostate
