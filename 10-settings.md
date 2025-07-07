@@ -14,4 +14,4 @@ this also works in the same way as the thermostate.
 
 ### Setting on/off timers
 You can set 4 different timers. Enter the switching times and select whether this is an absolute time or relative to sunrise or sunset.
-Check on which days the switch should be active. In the 'active automatic switches' select box, choose the option 'on/off timers'
+Check on which days the switch should be active. In the 'active automation' selectbox, choose the option 'on/off timers'
