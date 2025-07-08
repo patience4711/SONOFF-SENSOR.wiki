@@ -1,7 +1,7 @@
 ## GENERAL SETTINGS
 **Time Config:** In order to have a correct system time and sunrise/sunset values you have to fillup the 'time config' page.<br>
 **Mosquitto:**  Sends data about the sensor readings and the state of the switch to your mqtt broker. It even listens on its in topic for commands. You should provide data in the mosquitto page.<br>
-**settings:** In the settings menu you should uncheck 'serial debug' as this prevents the sensors to work.
+**settings:** In the settings menu you should uncheck 'serial debug' as this prevents the sensors to work. When you provide a name<br> this is used in the hostname of the device, so you can recognize it in your network.
 
 ## AUTOMATIC SWITCHING:
 The sonoff can switch automatically based on the time (timers) or based on sensor readings (e.g. thermostate).<br>
