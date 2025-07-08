@@ -1,11 +1,11 @@
 ## GENERAL SETTINGS
-In order to have a correct system time and sunrise/sunset values you have to fillup the 'time config' page.
-Also, when you want to work with mosquitto, you should provide data in the mosquitto page.<br>
-In the settings menu you should uncheck 'serial debug' as this prevents the sensors to work.
+**Time Config:** In order to have a correct system time and sunrise/sunset values you have to fillup the 'time config' page.<br>
+**Mosquitto:**  Sends data about the sensor readings and the state of the switch to your mqtt broker. It even listens on its in topic for commands. You should provide data in the mosquitto page.<br>
+**settings:** In the settings menu you should uncheck 'serial debug' as this prevents the sensors to work.
 
 ## AUTOMATIC SWITCHING:
-The sonoff can switch automatically based on the time (timers) or based on sensor readings (e.g. thermostate)
-via the webinterface we can do all the configuration. For instance we can configure a thermostate, when we connected a temperature sensor<br>
+The sonoff can switch automatically based on the time (timers) or based on sensor readings (e.g. thermostate).<br>
+Via the webinterface we can do all the configuration. For instance we can configure a thermostate, when we connected a temperature sensor<br>
 ## setup a thermostate
 You will get a very advanced thermostate that sends the sensor readings and the state of the relay via mosquitto.
 In our domotica software we can see a chart of the temperature and we can see if the thermostate switched off or on.
